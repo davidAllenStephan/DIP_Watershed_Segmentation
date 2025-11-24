@@ -1,0 +1,406 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.8.12)  20 NOV 2025 21:03
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**DIPFall2025_Marino_David_Assignment5.tex
+(./DIPFall2025_Marino_David_Assignment5.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-02-22>
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2022/07/02 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count185
+\c@section=\count186
+\c@subsection=\count187
+\c@subsubsection=\count188
+\c@paragraph=\count189
+\c@subparagraph=\count190
+\c@figure=\count191
+\c@table=\count192
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks16
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen141
+\Gin@req@width=\dimen142
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/caption/subcaption.sty
+Package: subcaption 2023/02/19 v1.6 Sub-captions (AR)
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/03/12 v3.6j Customizing captions (AR)
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/03/12 v2.4 caption3 kernel (AR)
+\caption@tempdima=\dimen143
+\captionmargin=\dimen144
+\caption@leftmargin=\dimen145
+\caption@rightmargin=\dimen146
+\caption@width=\dimen147
+\caption@indent=\dimen148
+\caption@parindent=\dimen149
+\caption@hangindent=\dimen150
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count193
+\c@continuedfloat=\count194
+)
+Package caption Info: New subtype `subfigure' on input line 239.
+\c@subfigure=\count195
+Package caption Info: New subtype `subtable' on input line 239.
+\c@subtable=\count196
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count197
+\float@exts=\toks17
+\float@box=\box51
+\@float@everytoks=\toks18
+\@floatcapt=\box52
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count198
+\Gm@cntv=\count199
+\c@Gm@tempcnt=\count266
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks19
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/l3backend/l3backend-pdftex.d
+ef
+File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count267
+\l__pdf_internal_box=\box53
+) (./DIPFall2025_Marino_David_Assignment5.aux)
+\openout1 = `DIPFall2025_Marino_David_Assignment5.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count268
+\scratchdimen=\dimen159
+\scratchbox=\box54
+\nofMPsegments=\count269
+\nofMParguments=\count270
+\everyMPshowfont=\toks20
+\MPscratchCnt=\count271
+\MPscratchDim=\dimen160
+\MPnumerator=\count272
+\makeMPintoPDFobject=\count273
+\everyMPtoPDFconversion=\toks21
+)
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.s
+ty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/local/texlive/2023basic/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: End \AtBeginDocument code.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 469.75502pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 650.43001pt, 72.26999pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=469.75502pt
+* \textheight=650.43001pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 9.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 9.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 9.
+[1
+
+{/usr/local/texlive/2023basic/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+[2] [3]
+<../images/metastatic-breast-cancer_crp1.jpg, id=16, 330.033pt x 244.5135pt>
+File: ../images/metastatic-breast-cancer_crp1.jpg Graphic file (type jpg)
+<use ../images/metastatic-breast-cancer_crp1.jpg>
+Package pdftex.def Info: ../images/metastatic-breast-cancer_crp1.jpg  used on i
+nput line 51.
+(pdftex.def)             Requested size: 140.92793pt x 104.40747pt.
+<../images/malaria_small.png, id=17, 265.59225pt x 196.93575pt>
+File: ../images/malaria_small.png Graphic file (type png)
+<use ../images/malaria_small.png>
+Package pdftex.def Info: ../images/malaria_small.png  used on input line 56.
+(pdftex.def)             Requested size: 140.92793pt x 104.50163pt.
+<../images/corn.jpg, id=19, 409.53pt x 730.73pt>
+File: ../images/corn.jpg Graphic file (type jpg)
+<use ../images/corn.jpg>
+Package pdftex.def Info: ../images/corn.jpg  used on input line 61.
+(pdftex.def)             Requested size: 140.92793pt x 251.46657pt.
+
+Underfull \hbox (badness 1533) in paragraph at lines 73--74
+[]\OT1/cmr/m/n/10 Consistent ob-ject ap-per-
+ []
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 75.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 75.
+
+Underfull \hbox (badness 1533) in paragraph at lines 88--89
+[]\OT1/cmr/m/n/10 Consistent ob-ject ap-per-
+ []
+
+[4 <../images/metastatic-breast-cancer_crp1.jpg> <../images/malaria_small.png> 
+<../images/corn.jpg>]
+<../images/cancer_kmeans.png, id=27, 550.055pt x 407.5225pt>
+File: ../images/cancer_kmeans.png Graphic file (type png)
+<use ../images/cancer_kmeans.png>
+Package pdftex.def Info: ../images/cancer_kmeans.png  used on input line 127.
+(pdftex.def)             Requested size: 140.92793pt x 104.41121pt.
+<../images/malaria_kmeans.png, id=28, 442.65375pt x 328.22626pt>
+File: ../images/malaria_kmeans.png Graphic file (type png)
+<use ../images/malaria_kmeans.png>
+Package pdftex.def Info: ../images/malaria_kmeans.png  used on input line 132.
+(pdftex.def)             Requested size: 140.92793pt x 104.49864pt.
+<../images/corn_kmeans.png, id=29, 409.53pt x 730.73pt>
+File: ../images/corn_kmeans.png Graphic file (type png)
+<use ../images/corn_kmeans.png>
+Package pdftex.def Info: ../images/corn_kmeans.png  used on input line 137.
+(pdftex.def)             Requested size: 140.92793pt x 251.46657pt.
+ [5 <../images/cancer_kmeans.png (PNG copy)> <../images/malaria_kmeans.png (PNG
+ copy)> <../images/corn_kmeans.png (PNG copy)>]
+<../images/cancer_thresh.png, id=33, 550.055pt x 407.5225pt>
+File: ../images/cancer_thresh.png Graphic file (type png)
+<use ../images/cancer_thresh.png>
+Package pdftex.def Info: ../images/cancer_thresh.png  used on input line 161.
+(pdftex.def)             Requested size: 140.92793pt x 104.41121pt.
+<../images/malaria_thresh.png, id=34, 442.65375pt x 328.22626pt>
+File: ../images/malaria_thresh.png Graphic file (type png)
+<use ../images/malaria_thresh.png>
+Package pdftex.def Info: ../images/malaria_thresh.png  used on input line 166.
+(pdftex.def)             Requested size: 140.92793pt x 104.49864pt.
+<../images/corn_thresh.png, id=35, 409.53pt x 730.73pt>
+File: ../images/corn_thresh.png Graphic file (type png)
+<use ../images/corn_thresh.png>
+Package pdftex.def Info: ../images/corn_thresh.png  used on input line 171.
+(pdftex.def)             Requested size: 140.92793pt x 251.46657pt.
+ [6 <../images/cancer_thresh.png (PNG copy)> <../images/malaria_thresh.png (PNG
+ copy)> <../images/corn_thresh.png (PNG copy)>]
+<../images/cancer_markers.png, id=39, 550.055pt x 407.5225pt>
+File: ../images/cancer_markers.png Graphic file (type png)
+<use ../images/cancer_markers.png>
+Package pdftex.def Info: ../images/cancer_markers.png  used on input line 181.
+(pdftex.def)             Requested size: 140.92793pt x 104.41121pt.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <9> on input line 182.
+<../images/malaria_markers.png, id=40, 442.65375pt x 328.22626pt>
+File: ../images/malaria_markers.png Graphic file (type png)
+<use ../images/malaria_markers.png>
+Package pdftex.def Info: ../images/malaria_markers.png  used on input line 186.
+
+(pdftex.def)             Requested size: 140.92793pt x 104.49864pt.
+<../images/corn_markers.png, id=41, 409.53pt x 730.73pt>
+File: ../images/corn_markers.png Graphic file (type png)
+<use ../images/corn_markers.png>
+Package pdftex.def Info: ../images/corn_markers.png  used on input line 191.
+(pdftex.def)             Requested size: 140.92793pt x 251.46657pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--208
+[]\OT1/cmr/m/n/10 High sep-a-ra-tion, how-ever,
+ []
+
+[7 <../images/cancer_markers.png (PNG copy)> <../images/malaria_markers.png (PN
+G copy)> <../images/corn_markers.png (PNG copy)>]
+<../images/cancer_boundaries.png, id=49, 550.055pt x 407.5225pt>
+File: ../images/cancer_boundaries.png Graphic file (type png)
+<use ../images/cancer_boundaries.png>
+Package pdftex.def Info: ../images/cancer_boundaries.png  used on input line 21
+5.
+(pdftex.def)             Requested size: 140.92793pt x 104.41121pt.
+<../images/malaria_boundaries.png, id=50, 442.65375pt x 328.22626pt>
+File: ../images/malaria_boundaries.png Graphic file (type png)
+<use ../images/malaria_boundaries.png>
+Package pdftex.def Info: ../images/malaria_boundaries.png  used on input line 2
+20.
+(pdftex.def)             Requested size: 140.92793pt x 104.49864pt.
+<../images/corn_boundaries.png, id=51, 409.53pt x 730.73pt>
+File: ../images/corn_boundaries.png Graphic file (type png)
+<use ../images/corn_boundaries.png>
+Package pdftex.def Info: ../images/corn_boundaries.png  used on input line 225.
+
+(pdftex.def)             Requested size: 140.92793pt x 251.46657pt.
+ [8 <../images/cancer_boundaries.png (PNG copy)> <../images/malaria_boundaries.
+png (PNG copy)> <../images/corn_boundaries.png (PNG copy)>]
+<../images/cancer_segmentation.png, id=55, 550.055pt x 407.5225pt>
+File: ../images/cancer_segmentation.png Graphic file (type png)
+<use ../images/cancer_segmentation.png>
+Package pdftex.def Info: ../images/cancer_segmentation.png  used on input line 
+249.
+(pdftex.def)             Requested size: 140.92793pt x 104.41121pt.
+<../images/malaria_segmentation.png, id=56, 442.65375pt x 328.22626pt>
+File: ../images/malaria_segmentation.png Graphic file (type png)
+<use ../images/malaria_segmentation.png>
+Package pdftex.def Info: ../images/malaria_segmentation.png  used on input line
+ 254.
+(pdftex.def)             Requested size: 140.92793pt x 104.49864pt.
+<../images/corn_segmentation.png, id=57, 409.53pt x 730.73pt>
+File: ../images/corn_segmentation.png Graphic file (type png)
+<use ../images/corn_segmentation.png>
+Package pdftex.def Info: ../images/corn_segmentation.png  used on input line 25
+9.
+(pdftex.def)             Requested size: 140.92793pt x 251.46657pt.
+ [9 <../images/cancer_segmentation.png (PNG copy)> <../images/malaria_segmentat
+ion.png (PNG copy)> <../images/corn_segmentation.png (PNG copy)>]
+<../images/cancer_zoomed.png, id=61, 100.375pt x 150.5625pt>
+File: ../images/cancer_zoomed.png Graphic file (type png)
+<use ../images/cancer_zoomed.png>
+Package pdftex.def Info: ../images/cancer_zoomed.png  used on input line 269.
+(pdftex.def)             Requested size: 140.92793pt x 211.42242pt.
+<../images/malaria_zoomed.png, id=62, 150.5625pt x 200.75pt>
+File: ../images/malaria_zoomed.png Graphic file (type png)
+<use ../images/malaria_zoomed.png>
+Package pdftex.def Info: ../images/malaria_zoomed.png  used on input line 274.
+(pdftex.def)             Requested size: 140.92793pt x 187.92084pt.
+<../images/corn_zoomed.png, id=63, 150.5625pt x 301.125pt>
+File: ../images/corn_zoomed.png Graphic file (type png)
+<use ../images/corn_zoomed.png>
+Package pdftex.def Info: ../images/corn_zoomed.png  used on input line 279.
+(pdftex.def)             Requested size: 140.92793pt x 281.88126pt.
+ [10 <../images/cancer_zoomed.png (PNG copy)> <../images/malaria_zoomed.png (PN
+G copy)> <../images/corn_zoomed.png (PNG copy)>]
+<../images/cancer_histogram.png, id=67, 578.16pt x 361.35pt>
+File: ../images/cancer_histogram.png Graphic file (type png)
+<use ../images/cancer_histogram.png>
+Package pdftex.def Info: ../images/cancer_histogram.png  used on input line 289
+.
+(pdftex.def)             Requested size: 140.92793pt x 88.07663pt.
+<../images/malaria_histogram.png, id=68, 578.16pt x 361.35pt>
+File: ../images/malaria_histogram.png Graphic file (type png)
+<use ../images/malaria_histogram.png>
+Package pdftex.def Info: ../images/malaria_histogram.png  used on input line 29
+4.
+(pdftex.def)             Requested size: 140.92793pt x 88.07663pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 295--295
+[]\OT1/cmr/m/n/9 (b) |range=2692, mean=647,
+ []
+
+<../images/corn_histogram.png, id=69, 578.16pt x 361.35pt>
+File: ../images/corn_histogram.png Graphic file (type png)
+<use ../images/corn_histogram.png>
+Package pdftex.def Info: ../images/corn_histogram.png  used on input line 299.
+(pdftex.def)             Requested size: 140.92793pt x 88.07663pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
+[]\OT1/cmr/m/n/9 (c) |range=1352, mean=150,
+ []
+
+[11 <../images/cancer_histogram.png> <../images/malaria_histogram.png> <../imag
+es/corn_histogram.png>] [12] [13] (./DIPFall2025_Marino_David_Assignment5.aux) 
+) 
+Here is how much of TeX's memory you used:
+ 3583 strings out of 477476
+ 66019 string characters out of 5824244
+ 1858388 words of memory out of 5000000
+ 23807 multiletter control sequences out of 15000+600000
+ 518135 words of font info for 51 fonts, out of 8000000 for 9000
+ 319 hyphenation exceptions out of 8191
+ 67i,8n,77p,329b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ </Users/davidmarino/Library/texlive/2023basic/texmf-var/fonts/pk/ljfour/jknap
+pen/ec/tcrm1000.600pk></usr/local/texlive/2023basic/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2023basic/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2023basic/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2023basic/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2023basic/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2023basic/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2023basic/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2023basic/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2023basic/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2023basic
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb>
+Output written on DIPFall2025_Marino_David_Assignment5.pdf (13 pages, 2846058 b
+ytes).
+PDF statistics:
+ 131 PDF objects out of 1000 (max. 8388607)
+ 66 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 121 words of extra memory for PDF output out of 10000 (max. 10000000)
+

@@ -1,0 +1,224 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage[margin=1in]{geometry}
+\title{CS 4650/7650 ECE 4655/7655 Digital Image Processing 2025 Homework 5: Watershed Segmentation and Object Counting}
+\author{David Allen Stephan Marino}
+\begin{document}
+\maketitle
+\newpage
+\section{Abstract}
+The student (David Marino) experiements and explores segmentation and object counting techniques.
+Utilizing k-means clustering, thresholding, binary morphology, and marker-controlled watershed segementation the student identifies cell features within example images.
+This paper begins with an analysis of the results at each step of the process with relevant comments to the context of the images.
+Then ends with with a conclusion on the overall effectivness of the overall segmentation pipeline.
+\newpage
+\section{Introduction}
+The images selected for this assignment all exhibit cell like features.
+However, they all exhibit overlapping, exhibit noise, and lack contrast with neighboring objects.
+The goal of this assignment is to segment the features of interest despite these irregular variances.
+
+The image labeled (a) is a histology slide of tissue treated with a H\&M stain exhibiting metastatic breast cancer.
+H\&M is the combination of hematoxylin and eosin.
+The hematoxylin stains the the cells nuclei purplish blue and eosin stains its cytoplasm pink.
+Cancer is identifiable within the nuclei and is the reason it was selected as the feature of interest for this image.
+
+The image labeled (b) is a thin blood smear treated with a giesma stain that is exhibiting malaria parisites.
+When the blood smear is treated with a giesma stain it highlights the malaria parisites as a purple dot within the orangish red blood cell.
+For this reason the blood cells are the selected feature of interest for this image.
+
+The image labeled (c) is simply a cob of corn.
+The purpose for this image is to exercise the students ability to apply a segmentation pipeline for a complex image.
+This image in particular has several characteristics that make it difficult to apply segmentation.
+The image is unevely illuminated with very bright and dark spots throughout.
+In addition, there is structural noise present, that being the husk of the corn itself that requires numourse transformations to remove.
+
+In order to segment the described images several techniques were used.
+K-Means clusturing is used to partition the pixels within an image where each pixel is grouped into a cluster with its nearest mean value.
+It is used, as well as thresholding, to create a binary mask in this assignment.
+Mophology transformations are used throughout to transform features into acceptable forms for the application of marker-controlled watershed segementation.
+Marker-controlled watershed segementation is a process to control the seperation of objects.
+It treats an image as a tophographic surface in which the height of "water" is continously increased.
+When groups of water known as "lakes" connect they are marked as an edge at their meeting point known as "watershed".
+Through this process overlapping features can be effectivly segmented.
+\newpage
+\section{Experiments and Results}
+\subsection{Original Images}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+		\includegraphics[width=\linewidth]{../images/metastatic-breast-cancer_crp1.jpg}
+		\caption{Metastatic breast cancer cells}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+		\includegraphics[width=\linewidth]{../images/malaria_small.png}
+		\caption{Malaria cells}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+		\includegraphics[width=\linewidth]{../images/corn.jpg}
+		\caption{Corn cob}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+	\end{subfigure}
+        \hfill
+        \begin{subfigure}{0.3\textwidth}
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+	\end{subfigure}
+\end{figure}
+
+\newpage
+\subsection{K-Means Segmentations}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_kmeans.png}
+		\caption{clusters=3}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_kmeans.png}
+		\caption{clusters=7}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/corn_kmeans.png}
+		\caption{clusters=7}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\newpage
+\subsection{Foreground Masks}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_thresh.png}
+		\caption{thresh=120}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_thresh.png}
+		\caption{thresh=90}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/corn_thresh.png}
+		\caption{thresh=10}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\newpage
+\subsection{Markers}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_markers.png}
+		\caption{$thresh=0.10*max_dist$}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_markers.png}
+		\caption{$thresh=0.55*max_dist$}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/corn_markers.png}
+		\caption{$thresh=0.10*max_dist$}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\newpage
+\subsection{Watershed Boundaries}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_boundaries.png}
+          \caption{}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_boundaries.png}
+          \caption{}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/corn_boundaries.png}
+          \caption{}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\newpage
+\subsection{Final Segmentation}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_segmentation.png}
+          \caption{}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_segmentation.png}
+          \caption{}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/corn_segmentation.png}
+          \caption{}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\newpage
+\subsection{Segementation Errors}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_zoomed.png}
+          \caption{}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_zoomed.png}
+          \caption{}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/corn_zoomed.png}
+          \caption{}
+	\end{subfigure}
+        \caption{}
+\end{figure}
+\newpage
+\subsection{Area Histograms}
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/cancer_histogram.png}
+		\caption{bins=350}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_histogram.png}
+		\caption{bins=100}
+	\end{subfigure}
+        \begin{subfigure}{0.3\textwidth}
+          \includegraphics[width=\linewidth]{../images/malaria_histogram.png}
+		\caption{bins=200}
+	\end{subfigure}
+	\caption{}
+\end{figure}
+\newpage
+\section{Conclusion}
+\newpage
+\section{References}
+\begin{itemize}
+	\item Dr. Filiz Bunyak\\
+	      \textit{Blob Detection}
+	\item Dr. Filiz Bunyak\\
+	      \textit{Segmentation}
+	\item OpenCV documentation\\
+	      \textit{https://docs.opencv.org/4.x/}.
+	\item PyPlot documentation\\
+	      \textit{https://matplotlib.org/stable/tutorials/pyplot.html}
+	\item Python documentation\\
+	      \textit{https://docs.python.org/3/}
+	\item JupyterLab documentation\\
+	      \textit{https://jupyterlab.readthedocs.io/en/latest/}
+	\item NumPy documentation\\
+	      \textit{https://numpy.org/doc/}
+\end{itemize}
+\end{document}
